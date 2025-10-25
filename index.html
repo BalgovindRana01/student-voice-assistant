@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Voice Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul>
+            <li class="active">Home</li>
+            <li>Notes</li>
+            <li>Schedule</li>
+            <li>Flashcards</li>
+            <li>Pomodoro</li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1>AI Voice Assistant for Students</h1>
+        <div class="mic-circle" onclick="startListening()">
+            <i class="mic-icon">🎤</i>
+        </div>
+        <p id="status">Tap the mic to speak</p>
+
+        <section id="notes">
+            <h2>📝 Smart Notes</h2>
+            <textarea id="noteInput" placeholder="Speak or type your note..."></textarea>
+            <button onclick="saveNote()">Save Note</button>
+            <div id="notesList"></div>
+        </section>
+
+        <section id="flashcards">
+            <h2>🧠 Flashcards</h2>
+            <button onclick="startFlashcardQuiz()">Start Quiz</button>
+            <div id="flashcard-display"></div>
+        </section>
+
+        <section id="pomodoro">
+            <h2>⏱️ Pomodoro Timer</h2>
+            <button onclick="startPomodoro()">Start</button>
+            <div id="timer">25:00</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

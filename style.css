@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0a0f1c;
+    color: #00ffff;
+    text-align: center;
+}
+
+.navbar {
+    background-color: #111;
+    padding: 1em;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    cursor: pointer;
+    padding: 0.5em 1em;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.navbar li:hover,
+.navbar .active {
+    border-color: #00ffff;
+}
+
+.container {
+    margin-top: 3em;
+    padding: 1em;
+}
+
+.mic-circle {
+    margin: 2em auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #00ffff 10%, #0a0f1c 90%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px #00ffff;
+    cursor: pointer;
+}
+
+.mic-icon {
+    font-size: 3em;
+}
+
+textarea {
+    width: 80%;
+    height: 100px;
+    margin-top: 1em;
+    background-color: #111;
+    color: #00ffff;
+    border: 1px solid #00ffff;
+    padding: 0.5em;
+}
+
+button {
+    margin-top: 1em;
+    padding: 0.5em 1em;
+    background-color: #00ffff;
+    color: #0a0f1c;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#timer {
+    font-size: 2em;
+    margin-top: 1em;
+}
